@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusKart | Second-hand books &amp; gadgets for students</title>
+<style>
+:root{--navy:#14264f;--blue:#1d3a8a;--yel:#fbbf24;--bg:#f6f7fb;--ink:#1b2236}
+*{box-sizing:border-box;margin:0}
+body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+a{color:inherit;text-decoration:none}
+nav{background:var(--navy);border-bottom:4px solid var(--yel);position:sticky;top:0;z-index:5}
+.w{max-width:1080px;margin:auto;padding:0 18px}
+.bar{display:flex;align-items:center;gap:22px;min-height:62px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:22px;color:#fff;display:flex;align-items:center;gap:8px}
+.brand img{height:34px;border-radius:6px}.brand b{color:var(--yel)}
+.links{display:flex;gap:18px;color:#d5dbef;font-size:15px}.links a:hover{color:var(--yel)}
+.srv{margin-left:auto;background:#0d1a3a;color:#cfe3ff;font-size:12px;padding:5px 12px;border-radius:99px;border:1px solid #2c4580}
+.srv i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;margin-right:6px}
+.hero{background:var(--navy);color:#fff;padding:54px 0 64px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-70px;top:-70px;width:300px;height:300px;border:3px dashed var(--yel);border-radius:50%;opacity:.45}
+.tag{display:inline-block;background:var(--yel);color:var(--navy);font-weight:800;padding:3px 12px;border-radius:6px;transform:rotate(-3deg);margin-bottom:14px}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.1;max-width:15ch;margin-bottom:14px}
+.hero p{color:#cfd7ee;max-width:46ch;margin-bottom:24px;font-size:17px}
+.search{display:flex;max-width:520px;background:#fff;border-radius:10px;overflow:hidden;position:relative;z-index:1}
+.search input{flex:1;border:0;padding:14px 16px;font-size:16px;outline:0;min-width:0}
+.btn{background:var(--yel);color:var(--navy);font-weight:700;padding:14px 20px;border:0;font-size:15px;cursor:pointer}
+.sec{padding:38px 0 6px}.sec h2{font-size:24px;border-left:6px solid var(--yel);padding-left:12px;margin-bottom:16px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.chip{border:2px solid #dde2f1;background:#fff;color:var(--ink);padding:7px 16px;border-radius:99px;font-size:14px;font-weight:600;cursor:pointer}
+.chip:hover{border-color:var(--yel)}.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e1e5f2;border-radius:14px;overflow:hidden;transition:.15s}
+.card:hover{border-color:var(--yel);transform:translateY(-3px)}
+.pic{height:140px;display:flex;align-items:center;justify-content:center;font-size:58px}
+.bd{padding:14px 16px 16px}.bd small{color:#6b7390}
+.bd h3{font-size:16px;margin:2px 0 12px;min-height:44px}
+.row{display:flex;justify-content:space-between;align-items:center}
+.price{font-weight:800;font-size:20px;color:var(--blue)}
+.b{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px}
+.New{background:#d1fae5;color:#065f46}.Good{background:#dbeafe;color:#1e40af}.Fair{background:#fef3c7;color:#92400e}
+.add{margin-top:12px;width:100%;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:9px;font-weight:600;cursor:pointer}
+.add:hover{background:var(--blue)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-bottom:34px}
+.step{background:#fff;border:2px dashed #cfd6ea;border-radius:14px;padding:22px}
+.step span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--yel);color:var(--navy);font-weight:800;margin-bottom:10px}
+.none{display:none;padding:24px;color:#6b7390}
+footer{background:var(--navy);color:#c7d0ea;margin-top:30px;border-top:4px solid var(--yel);padding:26px 0;font-size:14px}
+footer b{color:var(--yel)}
+@media(max-width:640px){.links{display:none}.srv{margin-left:0}}
+</style></head><body>
+<nav><div class="w bar">
+<a class="brand" href="#"><img src="logo.png" alt="" onerror="this.style.display='none'"><span>Campus<b>Kart</b></span></a>
+<div class="links"><a href="#shop">Browse</a><a href="#how">How it works</a><a href="#about">About</a></div>
+<div class="srv"><i></i>Served by i-0e5ac382fadf3c088 &middot; ap-south-1a</div>
+</div></nav>
+<header class="hero"><div class="w">
+<span class="tag">Starting at &#8377;150</span>
+<h1>Pass on what you&rsquo;ve finished with.</h1>
+<p>Buy and sell second-hand books, calculators and gadgets with students on your campus.</p>
+<div class="search"><input id="q" placeholder="Search books, calculators, headphones..." aria-label="Search"><button class="btn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Search</button></div>
+</div></header>
+<main class="w">
+<section class="sec" id="shop"><h2>Recently listed</h2>
+<div class="chips">
+<button class="chip on" data-c="all">All</button><button class="chip" data-c="books">Books</button><button class="chip" data-c="calc">Calculators</button><button class="chip" data-c="audio">Headphones</button><button class="chip" data-c="gad">Gadgets</button><button class="chip" data-c="stat">Stationery</button>
+</div>
+<div class="grid">
+<div class="card" data-c="books" data-t="engineering mathematics b.s. grewal"><div class="pic" style="background:#dbe4ff">&#128218;</div><div class="bd"><small>Books</small><h3>Engineering Mathematics &ndash; B.S. Grewal</h3><div class="row"><span class="price">&#8377;250</span><span class="b Good">Good</span></div><button class="add">Add to cart</button></div></div>
+<div class="card" data-c="books" data-t="data structures using c reema thareja"><div class="pic" style="background:#e0e7ff">&#128216;</div><div class="bd"><small>Books</small><h3>Data Structures using C</h3><div class="row"><span class="price">&#8377;220</span><span class="b Good">Good</span></div><button class="add">Add to cart</button></div></div>
+<div class="card" data-c="calc" data-t="casio fx-991es plus scientific calculator"><div class="pic" style="background:#d5f5ee">&#129518;</div><div class="bd"><small>Calculators</small><h3>Casio fx-991ES Plus Calculator</h3><div class="row"><span class="price">&#8377;650</span><span class="b Good">Good</span></div><button class="add">Add to cart</button></div></div>
+<div class="card" data-c="audio" data-t="boat rockerz bluetooth headphones"><div class="pic" style="background:#ede4ff">&#127911;</div><div class="bd"><small>Headphones</small><h3>boAt Rockerz Bluetooth Headphones</h3><div class="row"><span class="price">&#8377;900</span><span class="b Good">Good</span></div><button class="add">Add to cart</button></div></div>
+<div class="card" data-c="gad" data-t="wireless mouse logitech"><div class="pic" style="background:#ffe9cf">&#128433;</div><div class="bd"><small>Gadgets</small><h3>Wireless Mouse &ndash; Logitech</h3><div class="row"><span class="price">&#8377;400</span><span class="b Good">Good</span></div><button class="add">Add to cart</button></div></div>
+<div class="card" data-c="gad" data-t="arduino uno starter kit"><div class="pic" style="background:#d6efff">&#128268;</div><div class="bd"><small>Gadgets</small><h3>Arduino Uno Starter Kit</h3><div class="row"><span class="price">&#8377;700</span><span class="b Good">Good</span></div><button class="add">Add to cart</button></div></div>
+<div class="card" data-c="gad" data-t="16gb usb pen drive"><div class="pic" style="background:#ffe1e6">&#128190;</div><div class="bd"><small>Gadgets</small><h3>16GB USB 3.0 Pen Drive</h3><div class="row"><span class="price">&#8377;250</span><span class="b New">New</span></div><button class="add">Add to cart</button></div></div>
+<div class="card" data-c="stat" data-t="drafter geometry box engineering graphics"><div class="pic" style="background:#fff3c4">&#128208;</div><div class="bd"><small>Stationery</small><h3>Drafter + Geometry Box</h3><div class="row"><span class="price">&#8377;180</span><span class="b Fair">Fair</span></div><button class="add">Add to cart</button></div></div>
+</div>
+<p class="none" id="none">No items match your search. Try another word or category.</p>
+</section>
+<section class="sec" id="how"><h2>How it works</h2>
+<div class="steps">
+<div class="step"><span>1</span><h3>List your item</h3><p>Add a title, price, condition and a photo. It takes two minutes.</p></div>
+<div class="step"><span>2</span><h3>Find a buyer</h3><p>Juniors browse by category and budget and add your item to their cart.</p></div>
+<div class="step"><span>3</span><h3>Meet &amp; hand over</h3><p>Meet on campus, check the item and pay on handover.</p></div>
+</div></section>
+<section class="sec" id="about"><h2>About</h2>
+<p style="max-width:70ch;margin-bottom:10px">CampusKart is a student marketplace for second-hand books and gadgets. This demo page runs on AWS: two web servers in two Availability Zones behind an Application Load Balancer.</p></section>
+</main>
+<footer><div class="w">
+<p><b>CampusKart</b> &middot; Reuse more. Spend less.</p>
+<p>Hosted on AWS &middot; VPC, EC2, Load Balancer, S3, IAM, CloudWatch, CloudTrail</p>
+<p>This page was served by <b>i-0e5ac382fadf3c088</b> in <b>ap-south-1a</b>. Refresh to see the load balancer switch servers.</p>
+</div></footer>
+<script>
+var q=document.getElementById('q'),cs=document.querySelectorAll('.chip'),cd=document.querySelectorAll('.card'),cat='all';
+function f(){var n=0;cd.forEach(function(c){var ok=(cat=='all'||c.dataset.c==cat)&&c.dataset.t.indexOf(q.value.toLowerCase())>-1;c.style.display=ok?'':'none';if(ok)n++});document.getElementById('none').style.display=n?'none':'block'}
+q.oninput=f;cs.forEach(function(b){b.onclick=function(){cat=b.dataset.c;cs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');f()}});
+document.querySelectorAll('.add').forEach(function(b){b.onclick=function(){b.textContent='Added \u2713';setTimeout(function(){b.textContent='Add to cart'},1200)}});
+</script>
+</body></html>
