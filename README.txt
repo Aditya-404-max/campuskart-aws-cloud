@@ -9,4 +9,4 @@ Order
 1. Upload logo.png to S3 bucket campuskart-assets-aditya2026 (overwrite old one)
 2. Server 1: Stop -> Edit user data -> paste user-data-v2.txt -> Start
 3. Wait until target is Healthy, then do the same for Server 2
-4. Open the load balancer link (http://) and refresh: new design + Instance ID changes
+4. Open the load balancer link (http://campuskart-alb-1375123006.ap-south-1.elb.amazonaws.com/) and refresh: new design + Instance ID changes
